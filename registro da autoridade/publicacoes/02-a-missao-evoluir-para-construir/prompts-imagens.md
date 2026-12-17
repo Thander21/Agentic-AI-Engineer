@@ -1,53 +1,34 @@
 # Prompts de Imagem — Publicação 02 (A missão: evoluir para construir)
 
-**Peças associadas:** PUB-003 (Artigo) e PUB-004 (Chamada LinkedIn)  
-**Metáfora central:** Fantasia Medieval RPG / Isekai ("Reencarnei no Reino dos Agentes").  
-**Cenário e elementos:** Masmorra ancestral de pedra, forja arcana de regras, grimórios abertos, pergaminhos de contratos fiscais com selos de cera reais e o **"Campo de Força"** (barreira protetora rúnica de contenção).  
-**Estética:** Pintura digital épica de fantasia medieval (*Magic: The Gathering*, *Dungeons & Dragons* clássico). **Sem elementos sci-fi, sem neon e sem cyberpunk.**  
-**Diretriz de Consistência:** Manter as características do **mesmo protagonista** estabelecido nas artes anteriores da campanha (artesão-mago / engenheiro medieval com túnica de couro rústico de ferreiro e olhar focado).
+**Peças associadas:** PUB-003 (Artigo / Edição #02 da Newsletter) e PUB-004 (Chamada LinkedIn)  
+**Diretriz Visual:** Estilo Animação 3D Cinematográfica (Pixar / DreamWorks / Octane Render 3D).
 
 ---
 
-## 1. Imagem de Capa para o Artigo (PUB-003)
+## 1. Imagem Oficial de Capa da Edição #02 (16:9 Widescreen)
 
-- **Destino e Formato:** Banner panorâmico de topo de artigo no blog / GitHub / LinkedIn (**16:9**).
-- **Conceito Visual:** O protagonista na sua forja arcana de pedra na masmorra, iluminada pelo fogo da forja e tochas rústicas. Sobre a mesa de carvalho, pergaminhos com selos reais de cera e grimórios de regras. Diante dele, ergue-se um **campo de força rúnico translúcido** (escudo de energia mágica safira e dourada) que bloqueia e dissipa gavinhas de magia caótica e destrutiva vermelha (as alucinações da máquina) que tentam quebrar o código fiscal.
-- **Consistência (Character Reference):** No Midjourney, adicione no final do prompt `--cref <URL_DA_IMAGEM_ANTERIOR> --cw 100`. Em outras ferramentas (DALL-E, Recraft, Imagen), anexe a imagem do protagonista como input de referência.
+- **Arquivo Oficial:** `registro da autoridade/publicacoes/02-a-missao-evoluir-para-construir/capa-edicao-02.jpg`
+- **Conceito:** O cenário da forja de pedra na masmorra com a cúpula de energia/campo de força translúcido em azul-safira e ciano repelindo magias vermelhas caóticas de bugs e alucinações. No interior seguro do campo de força, o protagonista 3D canônico (com óculos na testa, avental de couro, multímetro e mochila de servidores com cabos azuis) inspeciona atentamente o contrato de missão fiscal com selo de cera vermelha, auxiliado pela luz do robô esférico dourado com asas holográficas em ciano elétrico, com a tipografia editorial completa de capa integrada.
 
-### Prompt em Inglês (Midjourney v6.1, DALL-E 3, Imagen 3, Ideogram)
+### Prompt Canônico Utilizado
+
 ```text
-Cinematic 16:9 wide shot, dark fantasy medieval RPG style, consistent character reference. The same recurring protagonist—an experienced medieval artisan-mage and master builder with sharp, focused analytical eyes and weathered hands, wearing a rugged dark leather and linen craftsman tunic with brass buckles. He stands inside his ancient stone dungeon forge illuminated by deep orange embers and flickering wall torches. On his heavy oak workbench lie illuminated contract parchment scrolls with bright royal wax seals and thick open leather grimoires. In front of him, an imposing, translucent sapphire-blue and golden runic protective force field shield erupts from the ground, effortlessly blocking and shattering chaotic crimson tendrils of rogue destructive magic that burst into harmless golden embers. Highly detailed stone textures, rustic medieval craftsmanship, dramatic candlelight and magical rim lighting, oil-painted digital fantasy art style, Magic: The Gathering aesthetic, ultra-sharp 8k. --ar 16:9 --v 6.1 --style raw
+Official cinematic 3D editorial cover art in 16:9 widescreen format, seamlessly combining the scene composition of reference image 1 (Gemini_Generated_Image_mk7tmnmk7tmnmk7t.jpg), the canonical 3D protagonist character of reference image 2 (modelo-aventura-turnaround.jpg), and the canonical golden flying robot companion of reference image 3 (modelo-robo-agent-ai.jpg) in high-end stylized 3D animation style (Pixar and DreamWorks CGI aesthetic, Octane 3D render).
+
+SCENE & COMPOSITION:
+Inside an ancient medieval stone forge workshop illuminated by torchlight and a burning stone hearth. Enclosing the central rustic wooden workbench is a magnificent, glowing translucent hemispherical force field dome made of sapphire-blue and cyan neon energy, shimmering with golden runic inscriptions and glowing algorithmic logic circuits. Outside the dome, chaotic red magical tendrils of bug-corrupted dark magic strike violently against the force shield, harmlessly exploding into brilliant bursts of golden sparks and embers upon impact. On the stone floor beside the workbench sits the heavy leather adventurer backpack equipped with a functioning mini server rack showing blinking green and red LEDs and coiled blue ethernet cables, next to a classic lit antique brass oil lantern casting warm yellow light.
+
+PROTAGONIST:
+The 3D stylized animated male engineer character, around 40 years old, short dark brown hair, light stubble beard, and brass steampunk goggles resting on his forehead. He wears his signature brown leather artisan work apron with brass buckles over an olive-grey medieval tunic, with a yellow digital multimeter attached to his apron strap. He has an intelligent, analytical, and focused expression as he holds and carefully inspects an ancient quest parchment contract stamped with a prominent red wax seal.
+
+ROBOT COMPANION 'AGENT AI':
+The spherical golden brass AI robot hovering gently inside the forcefield dome next to the protagonist. It features polished brass casing, glowing electric cyan holographic dragonfly-like wings, and a glossy black visor displaying a joyful cyan smiling face (^‿^), casting a soft illumination onto the contract.
+
+EDITORIAL TYPOGRAPHY:
+At the top in clean lettering: 'REENCARNEI NO REINO DOS AGENTES • EDIÇÃO #02'
+Prominent bold title: '02. A MISSÃO: EVOLUIR PARA CONSTRUIR'
+Sleek subtitle: 'Aceitei a missão principal. Devia ter lido as letras miúdas.'
+
+LIGHTING:
+Dramatic dual lighting scheme: warm golden firelight from stone hearth and oil lantern colliding with luminescent sapphire-blue and electric cyan highlights. Sharp focus, ultra-detailed textures, 8k resolution. --ar 16:9
 ```
-
-### Versão em Português (para modelos com entrada direta em PT)
-```text
-Cena cinematográfica panorâmica (16:9), estilo RPG de fantasia medieval clássica, mantendo o mesmo personagem protagonista anterior. O protagonista é um artesão-mago e engenheiro medieval experiente, com olhar atento e concentrado, vestindo túnica rústica de couro escuro e linho com fivelas de bronze. Ele está em sua oficina de forja dentro de uma masmorra de pedra ancestral, iluminada por tochas de parede e brasas alaranjadas. Sobre a pesada mesa de carvalho há pergaminhos de contratos antigos com selos de cera vermelhos e grimórios abertos com escritas douradas. À frente dele ergue-se um poderoso campo de força rúnico translúcido em tons de azul-safira e dourado, bloqueando com firmeza tentáculos de magia vermelha caótica e destrutiva, que se estilhaçam em faíscas douradas inofensivas. Texturas ricas de pedra rústica e ferro forjado, iluminação dramática por tochas e luz mágica, arte de fantasia épica, alta resolução 8k, sem textos.
-```
-
----
-
-## 2. Imagem para Stub / Open Graph Card do LinkedIn (PUB-004)
-
-- **Destino e Formato:** Miniatura de visualização de link no LinkedIn (**1.91:1 / 1200x630**).
-- **Conceito Visual:** Composição centralizada de altíssimo contraste para visualização rápida no feed mobile. No centro exato, um **domo/escudo de força arcano impenetrável**. No interior seguro da barreira, um pergaminho oficial intacto com selo de cera real repousa sereno sobre um pedestal de pedra. Do lado de fora, a escuridão da masmorra com raios mágicos carmesins e fumaça caótica colidindo violentamente contra o escudo e explodindo em faíscas douradas.
-- **Regra de Ouro:** Zero textos miúdos para garantir leitura limpa no feed mobile; foco absoluto no impacto visual do campo de força contendo o caos.
-
-### Prompt em Inglês (Midjourney v6.1, DALL-E 3, Imagen 3, Ideogram)
-```text
-Open Graph social link card, 1200x630 aspect ratio (1.91:1), bold centered composition, dark medieval fantasy RPG aesthetic. In the dead center of the frame, a glowing, indestructible translucent magical barrier dome engraved with ancient protective sapphire and gold runes. Inside the peaceful protective sanctuary, an authentic rolled parchment scroll bearing an official royal red wax seal rests safely on a rustic stone pedestal, completely untouched and serene. Outside the dome, a dark dungeon void with volatile crimson spell-lightning and chaotic smoke crashing forcefully against the magical shield, shattering into golden sparks upon impact. High visual contrast designed specifically for mobile social feeds, no small text, clean silhouette, epic digital fantasy art style, 8k resolution. --ar 1200:630 --v 6.1 --style raw
-```
-
-### Versão em Português (para modelos com entrada direta em PT)
-```text
-Imagem de cartão social Open Graph (proporção 1200x630 / 1.91:1), composição centralizada de alto impacto visual, estilo fantasia medieval de masmorra. No centro exato da cena, um domo de barreira mágica indestrutível e translúcido brilha com runas místicas em azul-safira e dourado. No interior protegido e calmo da barreira, um pergaminho antigo de contrato com selo de cera real vermelho permanece totalmente seguro e intocado sobre um pedestal de pedra rústica. Ao redor do domo, relâmpagos de magia carmesim caótica e sombras turbulentas colidem violentamente contra a barreira, estilhaçando-se em faíscas incandescentes. Contraste marcante otimizado para o feed mobile do LinkedIn, sem textos ou letras, arte digital de fantasia medieval épica, foco limpo e marcante.
-```
-
----
-
-## Dicas para Manter a Consistência entre Publicações
-
-1. **Uso de Imagens Anteriores como Âncora:**
-   - No **Midjourney**: Use `--cref [URL_da_imagem_do_episodio_anterior] --cw 100` para manter tanto os traços do rosto quanto o vestuário de couro/artesão medieval.
-   - No **DALL-E 3 / ChatGPT Plus**: Carregue o arquivo `Gemini_Generated_Image_*.jpg` salvo nesta pasta como imagem de referência antes de enviar o prompt em texto.
-2. **Prompts Negativos Sugeridos:**
-   - `no sci-fi, no futuristic elements, no neon lights, no circuit boards, no modern technology, no modern clothes, no blurry artifacts, no text, no letters, no watermark`.

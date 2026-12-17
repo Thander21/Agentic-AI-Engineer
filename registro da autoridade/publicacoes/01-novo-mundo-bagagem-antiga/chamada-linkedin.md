@@ -1,16 +1,25 @@
-# Chamada — Novo mundo, bagagem antiga
+# Chamada — Novo mundo, bagagem antiga (Lançamento da Newsletter)
 
-Sabe aquelas histórias em que o protagonista renasce em outro mundo e leva consigo o que aprendeu na vida anterior?
+Sabe aquelas histórias em que o protagonista renasce em outro mundo levando consigo tudo o que aprendeu na vida anterior?
 
-É mais ou menos assim que vejo minha jornada desenvolvendo software com IA. Trouxe anos de TI: sistemas, servidores, bancos de dados… uma bagagem respeitável. Só faltava combinar com aquele mundo novo quais habilidades ele aceitava na transferência.
+É exatamente assim que vejo minha jornada desenvolvendo software com IA. 
 
-A IA escrevia o código e me fazia perguntas. Algumas eu não sabia responder.
+Trouxe comigo uma bagagem pesada de TI: anos lidando com sistemas, servidores, bancos de dados, suporte e infraestrutura. Uma bagagem respeitável para qualquer inventário. Só faltava combinar com esse novo mundo quais habilidades ele realmente aceitava na transferência.
 
-Construir meu próprio software com agentes me colocou nessa posição curiosa: ter experiência suficiente para reconhecer que havia um problema e, às vezes, ainda não ter conhecimento suficiente para escolher a solução.
+Porque quando você sai do uso básico de chat e entra na Engenharia Agêntica para construir sistemas reais, uma coisa curiosa acontece:
 
-Dava para chegar com pose de veterano. O tutorial, pelo visto, continuava obrigatório.
+A IA escreve o código com uma velocidade impressionante — e, em troca, devolve perguntas difíceis de arquitetura.
 
-Resolvi começar a contar essa história. Ela já estava acontecendo havia algum tempo; agora estou abrindo o diário.
+Perguntas que a minha experiência prévia me permitia reconhecer como críticas, mas que eu ainda não dominava a teoria para responder com segurança. Dava para chegar com pose de veterano. Mas o tutorial continuava obrigatório.
 
-É por aí que começa **“Novo mundo, bagagem antiga”**. Se você também anda conciliando a vontade de construir com o tamanho do que ainda precisa aprender, vem comigo. Tenho uma história para contar.
+Para documentar esse percurso sem filtros, sem hypes vazios e com os erros e acertos do laboratório real, criei a newsletter oficial da série aqui no LinkedIn:
 
+⚔️ **Reencarnei no Reino dos Agentes**
+
+A cada 15 dias, compartilho os bastidores práticos de quem está construindo software com múltiplos agentes, enfrentando testes impiedosos e reconstruindo seus próprios fundamentos de engenharia de software.
+
+A **Edição #01 — “Novo mundo, bagagem antiga”** já está no ar, abrindo as portas dessa masmorra técnica.
+
+Se você também anda conciliando a vontade de construir coisas grandiosas com a humildade de encarar o tamanho do que ainda precisa aprender, o convite está feito:
+
+👉 Assine a newsletter para acompanhar as próximas edições direto no seu e-mail e confira a Edição #01 no link dos comentários (ou no card abaixo)!

@@ -47,7 +47,7 @@ A produção textual é centralizada no agente **`editorial`** (`.aiox-core/deve
 | `*write` | Redige o esboço estruturado ou versão completa, com tom autêntico e didática progressiva. |
 | `*review` | Executa o Quality Gate dos 4 Pilares: 1) Fatos e Fontes, 2) Estrutura e Didática, 3) Voz e Fluidez, 4) Norma e Prova Final. |
 | `*refine` | Aplica correções e integra melhorias preservando o que funciona. |
-| `*proof` | Prova final técnica (gramática, links, markdown, resíduos). |
+| `*proof` | Prova final técnica (gramática, links, markdown, resíduos) + **Exportação pronta para LinkedIn** (geração de versão Rich Text HTML sem tags `.md`, com subtítulos `H1`/`H2`, negritos, citações, tabelas convertidas em listas estruturadas e fluxogramas em desenho Unicode/Mermaid prontos para copiar e colar direto no editor de artigos do LinkedIn). |
 
 ### Os Dois Pipelines Operacionais
 
@@ -64,15 +64,32 @@ A produção textual é centralizada no agente **`editorial`** (`.aiox-core/deve
   - **Para Estudos:** `@education` (Wiggins / Sweller / Merrill) para didática do livro, `@deep-research` para pesquisas primárias e `@dispatch` para arquitetura agêntica e DAGs.
 - Não crie pareceres burocráticos ou comitês artificiais de IAs. Use o ciclo direto de valor: elicitação/briefing → enriquecimento do anexo → redação → revisão dos 4 pilares → refinamento → leitura autoral.
 
-### 4.1. Regras para Chamadas de Redes Sociais (LinkedIn)
+### 4.1. Regras para Chamadas e Formatação de Artigos no LinkedIn
 - **Nunca resumir o artigo:** As chamadas para redes (`chamada-linkedin.md`) NUNCA devem ser resumos, sinopses ou listas tópicas do artigo. Elas devem ser textos novos, magnéticos e provocativos, construindo uma reflexão autoral independente sobre a dor, o paradoxo ou a decisão de engenharia, gerando curiosidade visceral para a leitura do artigo completo.
+- **Exportação Pronta para Colar no LinkedIn (`linkedin-artigo-pronto.html`):** Como o editor de Artigos do LinkedIn (*LinkedIn Publishing*) não interpreta tags Markdown brutas (`##`, `**`, `> [!TIP]`), não possui suporte nativo a tabelas (`|---|---|`) e não renderiza código Mermaid cru, a etapa final (`*proof`) de artigos ou capítulos destinados a publicação deve sempre gerar um arquivo HTML de cópia rápida (`linkedin-artigo-pronto.html`) contendo:
+  1. **Botão de Cópia Rich Text (1 clique):** Copia o conteúdo já renderizado (`H1`, `H2`, **negrito**, *itálico*, `blockquote`, links e listas) para colar direto no LinkedIn sem nenhuma tag `.md` residual;
+  2. **Tabelas Convertidas em Listas Estruturadas:** Todas as matrizes/tabelas convertidas em blocos de tópicos escaneáveis com rótulos em negrito (compatíveis com leitura mobile e desktop no LinkedIn);
+  3. **Desenhos de Fluxo Duplos:** Cada diagrama apresentado tanto em **Desenho de Fluxo Unicode (`┌──┐ ➔ └──┘`)** pronto para bloco de código (*Snippet*) quanto renderizado visualmente na página para captura/upload de imagem;
+  4. **Alertas Convertidos em Citações Editoriais:** Callouts do GitHub (`[!IMPORTANT]`, `[!TIP]`, `[!NOTE]`) convertidos em `<blockquote>` nativos com ícone e rótulo limpo.
 
 ### 4.2. Regras para Prompts de Imagens e Identidade Visual
-- **Tema Obrigatório — Fantasia Medieval:** O universo narrativo do projeto é estritamente **Fantasia Medieval RPG / Isekai ("Reencarnei no Reino dos Agentes")**. **NUNCA** gerar estética de ficção científica (sci-fi), cyberpunk, neon espacial ou futurismo digital. Todo conceito tecnológico deve ser metaforizado no imaginário medieval épico: masmorras de pedra, forjas ancestrais, tochas rústicas, pergaminhos com selos reais de cera, grimórios de couro e barreiras/campos de força rúnicos.
-- **Consistência Obrigatória do Protagonista:** Sempre manter a descrição detalhada e as características visuais do **mesmo personagem** (o protagonista artesão-mago/engenheiro medieval) utilizado como referência nas imagens anteriores da campanha, assegurando identidade contínua entre as publicações.
-- **Diferenciação Capa vs. Stub (Open Graph):**
-  - **Capa do Artigo (Hero Image - 16:9):** Cena panorâmica imersiva e narrativa, mostrando o protagonista em ação na forja/masmorra.
-  - **Stub Social / Open Graph (LinkedIn Link Preview - 1.91:1 / 1200x630):** Composição centralizada de alto impacto visual e forte contraste para parar o scroll no feed mobile, sem textos pequenos que fiquem ilegíveis, focando no símbolo do domo/escudo de força arcano.
+- **Direção Visual Canônica Unificada:**
+  - **Estilo:** Estritamente **Animação 3D Cinematográfica Estilizada (Pixar / DreamWorks / Octane Render 3D)**, eliminando estilos 2D/anime planos genéricos.
+  - **Para a Jornada do Herói e Estudos do Grimório:** Isekai / Fantasia Medieval com tecnologia real (placas PCB, chips de IA, cabos azuis, servidores e multímetro na forja/masmorra). Manter a consistência rigorosa do protagonista artesão-engenheiro Rahman e do robô dourado Agent AI.
+  - **Para Ferramentas de Estudo, Bastidores e Dogfooding (ex: FlutterGuard AI / Build in Public):** Vida real contemporânea com o mesmo protagonista 3D em roupas casuais (camisa flanela xadrez, jeans, família e furões de estimação), com humor sobre a "Expectativa vs. Realidade".
+- **Geração Automática de Imagens:** Sempre que uma imagem for demandada, além do arquivo `prompt-imagem.md`, acione o subagente `image-generator` para renderizar e salvar o arquivo `.jpg` diretamente na pasta da respectiva publicação.
+- **Invariantes para Posts de Feed no LinkedIn:**
+  - **Teto Absoluto:** 3.000 caracteres com espaços.
+  - **Faixa de Trabalho Segura:** 2.500 a 2.800 caracteres.
+  - **Gancho Inicial:** Máximo de 140 caracteres para leitura limpa antes do corte no feed mobile.
+- **Consistência Obrigatória do Protagonista (no Eixo Medieval):** Sempre manter a descrição detalhada e as características visuais do **mesmo personagem** (o protagonista artesão-mago/engenheiro medieval) e seu mascote familiar de IA, conforme o [Character Sheet](registro%20da%20autoridade/design-system/CHARACTER_SHEET.md) e o [Prompt Harness](registro%20da%20autoridade/design-system/PROMPT_HARNESS.md).
+- **Design System & Visual Harness Obrigatório:** Todas as ilustrações, capas e thumbs devem seguir as especificações canônicas em `registro da autoridade/design-system/`:
+  - [Character Sheet](registro%20da%20autoridade/design-system/CHARACTER_SHEET.md): invariantes fisionômicos do protagonista Rahman (~40 anos, óculos de proteção técnicos repousados na testa, cabelo escuro curto, avental de couro de artesão, mochila com rack de servidores e cabos azuis) e do agente familiar alado de IA.
+  - [Template de Thumbnails](registro%20da%20autoridade/design-system/TEMPLATE_THUMBNAILS.md): capas 16:9 com identidade de tech cover card (selo da série/edição, título em caixa alta e subtítulo/gancho provocativo de leitura).
+  - [Prompt Harness](registro%20da%20autoridade/design-system/PROMPT_HARNESS.md): fórmula canônica para geração contínua garantindo a mesma assinatura visual entre as edições.
+- **Regra de Imagem Única por Edição (Zero Redundância):**
+  - Para Artigos e Edições de Newsletter, mantém-se **estritamente uma única imagem oficial em 16:9** (`capa-edicao-NN.jpg`). O LinkedIn gera automaticamente o card de compartilhamento de feed a partir da própria capa da edição, tornando desnecessária a criação de stubs ou imagens 1:1 duplicadas para a mesma peça.
+  - Imagens 1:1 quadradas ficam reservadas exclusivamente para a **Logo da Newsletter** (`logo-newsletter.jpg`) e posts nativos de feed sem artigo longo.
 
 ## 5. Limites antes de agir
 

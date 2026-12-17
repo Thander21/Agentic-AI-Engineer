@@ -1,6 +1,6 @@
 # Mapa de estudos e capítulos
 
-**Versão:** 2.0 — 19/10/2026. **Natureza:** Mapa de estudos da formação técnica e índice central dos capítulos de estudos.
+**Versão:** 2.1 — 26/10/2026. **Natureza:** Mapa de estudos da formação técnica e índice central dos capítulos de estudos.
 
 [Índice de estudos](README.md) · [Acervo de publicações](<../registro da autoridade/PUBLICACOES.md>) · [Governança AIOX](<../AGENTS.md>)
 
@@ -20,7 +20,7 @@ Abaixo está a trilha completa dos 20 capítulos de estudos organizados em suas 
 
 | Ordem / ID | Parte e Capítulo de Estudo | Documento Base | Objetivo Central | Pré-requisitos | Estado |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 00 / CAP-00 | 0 — Setup, IDE, harness, git e loops | [Base CAP-00](00-setup-ide-harness-e-loops/documento-base.md) | Estruturar ambiente profissional com MCP, rules, skills, subagentes e git worktrees. | Ponto de partida; nenhum CAP anterior exigido. | Planejado — ponto de entrada inicial |
+| 00 / CAP-00 | 0 — Setup, IDE, harness, git e loops | [Base CAP-00](00-setup-ide-harness-e-loops/documento-base.md) | Estruturar ambiente profissional com MCP, rules, skills, subagentes e git worktrees. | Ponto de partida; nenhum CAP anterior exigido. | Capítulo revisado (r03 — `*proof` concluído) |
 | 01 / CAP-01 | I — Campo de força, validações e governança | [Base CAP-01](01-campo-de-forca-validacoes-e-governanca/documento-base.md) | Construir guardrails (linter/pre-commit), validação caixa-preta e validar sem ler código (caso PDV D+). | CAP-00 | Planejado — novo ponto de entrada prático |
 | 02 / CAP-02 | II — Problema, requisitos e atributos de qualidade | [Base CAP-02](02-problema-requisitos-e-atributos-de-qualidade/documento-base.md) | Formular requisitos inequívocos e cenários de atributos de qualidade (NFRs) mensuráveis. | CAP-01 | Planejado |
 | 03 / CAP-03 | II — Linguagem e fronteiras de domínio | [Base CAP-03](03-linguagem-e-fronteiras-de-dominio/documento-base.md) | Aplicar Linguagem Ubíqua, Bounded Contexts e Context Mapping (DDD) para guiar agentes. | CAP-02 | Planejado |
@@ -56,7 +56,7 @@ Abaixo está a trilha completa dos 20 capítulos de estudos organizados em suas 
 
 | Capítulo | Documentos de Trabalho | Fontes Selecionadas | Registro / Evidência | Próxima Ação |
 | :--- | :--- | :--- | :--- | :--- |
-| **CAP-00** | [Base CAP-00](00-setup-ide-harness-e-loops/documento-base.md) | Anthropic MCP, Git Worktrees, Harness Engineering | Ponto de partida de infraestrutura definido | Iniciar preparação técnica da unidade |
+| **CAP-00** | [FIC-CAP-00 r03](00-setup-ide-harness-e-loops/ficha-editorial.md) · [Base CAP-00 r03](00-setup-ide-harness-e-loops/documento-base.md) · [LinkedIn Ready](00-setup-ide-harness-e-loops/linkedin-artigo-pronto.html) | Anthropic MCP, Git Worktrees, Agent Skills, SpecSimpleKit / Frameworks SDD | Ciclo editorial completo (`*interview` a `*proof` r03 em 26/10/2026) + versão Rich Text pronta para colar no LinkedIn | Concluído; pronto para commit autoral e avanço ao CAP-01 |
 | **CAP-01** | [Base CAP-01](01-campo-de-forca-validacoes-e-governanca/documento-base.md) | Clean Architecture, MOC/SEFAZ (XSD), Evolutionary Architectures | Caso prático delimitado no PDV D+ fiscal | Iniciar preparação técnica da unidade |
 | **CAP-10** | [FIC-CAP-10 r03](10-execucao-runtime-e-memoria/ficha-editorial.md) · [Base CAP-10](10-execucao-runtime-e-memoria/documento-base.md) | Dart Overview, DevTools Memory, Functions & Debugger | Ponto de partida autoral delimitado em Dart desktop; caso síncrono estruturado | Preparação conferida; aguarda pré-requisitos pedagógicos |
 | **Demais CAPs** | Pastas dedicadas com seus respectivos `documento-base.md` | Obras primárias e documentações mapeadas nos documentos base | Aguardando avanço da sequência de estudos | Iniciar preparação da unidade ao atingir seus pré-requisitos |
@@ -65,5 +65,5 @@ Abaixo está a trilha completa dos 20 capítulos de estudos organizados em suas 
 
 ## Pendências Concretas
 
-1. **CAP-00 e CAP-01:** Novos pontos de entrada criados. Podem ter suas fichas editoriais preparadas quando autorizado o início da escrita.
+1. **CAP-01:** Ponto de entrada prático da Parte I (Campo de Força). Com o CAP-00 concluído e revisado, pode iniciar seu ciclo editorial (`*interview` / `*brief`) quando autorizado.
 2. **CAP-10 (antigo CAP-01):** Preparação conceitual em Dart desktop preservada de forma íntegra; agora posicionada pedagogicamente na Parte V (O Chão da Máquina).

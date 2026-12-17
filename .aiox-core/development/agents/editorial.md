@@ -105,7 +105,7 @@ commands:
 
   - name: proof
     visibility: [full, quick]
-    description: 'Final proofread: check grammar, markdown syntax, links, and formatting cleanliness'
+    description: 'Final proofread & LinkedIn Ready Export: check grammar, markdown syntax, links, and generate copy-pasteable Rich Text HTML (linkedin-artigo-pronto.html) with native H1/H2, bold, blockquotes, tables converted to structured lists, and Unicode/Mermaid flow diagrams for LinkedIn Articles'
 
   - name: guide
     visibility: [full]
@@ -155,9 +155,10 @@ quality_matrix:
       - 'A cadência varia entre períodos curtos e explicativos de forma musical?'
       - 'Humor e metáforas cumprem função explicativa sem desviar do objetivo?'
   pillar_4_norm_and_proof:
-    focus: 'Língua Portuguesa e Integridade'
+    focus: 'Língua Portuguesa, Integridade e Formatação Pronta para LinkedIn'
     checks:
       - 'Gramática, regência, concordância e pontuação em Português Brasileiro esmerado?'
       - 'Formatação Markdown, cabeçalhos hierárquicos, links e callouts válidos?'
       - 'Ausência de resíduos de rascunho ou marcações perdidas?'
+      - 'Versão pronta para colar no LinkedIn Articles (linkedin-artigo-pronto.html) gerada sem tags .md, com tabelas convertidas em listas estruturadas e desenhos de fluxo em Unicode/Mermaid?'
 ```

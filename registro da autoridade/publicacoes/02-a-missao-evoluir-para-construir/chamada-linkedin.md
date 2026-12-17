@@ -12,10 +12,10 @@ Se você não coloca rédeas de ferro na máquina, ela conserta a maçaneta da p
 
 Chega de ilusão: a habilidade mais rara e valiosa na era da IA migrou da **digitação de sintaxe** para a **governança de contratos e contenção de agentes**.
 
-No segundo artigo da minha série autoral, compartilho os bastidores desse choque de realidade, a recusa categórica tanto dos manuais arcaicos quanto do hype irresponsável, e como comecei a forjar o meu próprio "Campo de Força" para domar a máquina.
+Na **Edição #02** da newsletter **“Reencarnei no Reino dos Agentes”**, compartilho os bastidores desse choque de realidade, a recusa categórica tanto dos manuais arcaicos quanto do hype irresponsável, e como comecei a forjar o meu próprio "Campo de Força" para domar a máquina.
 
-👉 Leia o artigo completo aqui:  
-[Link do Artigo no GitHub / Blog]
+👉 Confira a Edição #02 completa e assine a newsletter para acompanhar cada capítulo quinzenal direto no seu e-mail:
 
 ---
+
 #EngenhariaDeSoftware #InteligenciaArtificial #AIEngineering #AgentesDeIA #GovernancaAgente #DesenvolvimentoDeSoftware #TechLeadership

@@ -51,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#InteligenciaArtificial",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +75,8 @@
               "title": "Marcadores"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -184,8 +185,9 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "fe4a5a724063fe8b",
+  "active": "769ebee78cf962ea",
   "lastOpenFiles": [
+    "ferramentas de estudo/VagasAutomatizado/hunter/__pycache__/web_ui.cpython-315.pyc",
     "ferramentas de estudo/SDD-TDDkit/docs/Specs/concluidas/01-instalador-modo-agente/verify.md",
     "ferramentas de estudo/SDD-TDDkit/docs/Specs/changes/08-endurecer-frase-aprovacao/origem/08 - Endurecer frase de aprovacao.md",
     "ferramentas de estudo/SDD-TDDkit/docs/Specs/changes/08-endurecer-frase-aprovacao/origem",
@@ -220,7 +222,6 @@
     "spec editorial/historico/2026-10-16-antes-dos-escopos-de-ferramentas/README.md",
     "spec editorial/historico/2026-10-16-antes-dos-escopos-de-ferramentas/AGENTS.md",
     "spec editorial/historico/2026-10-16-antes-do-mapa-de-uso-dos-estudos/PRESERVACAO.md",
-    "spec editorial/historico/2026-10-16-antes-do-readme-organizacao-final/PRESERVACAO.md",
-    "spec editorial/historico/2026-10-16-antes-do-mapa-de-uso-do-registro/PRESERVACAO.md"
+    "spec editorial/historico/2026-10-16-antes-do-readme-organizacao-final/PRESERVACAO.md"
   ]
 }
