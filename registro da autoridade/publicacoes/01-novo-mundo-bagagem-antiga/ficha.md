@@ -4,7 +4,7 @@
 **Origem:** [Jornada, etapa 01](<../../Template jornada do heroi/01-novo-mundo-bagagem-antiga.md>)  
 **Peças entregues:** [artigo.md](artigo.md) (r05) · [chamada-linkedin.md](chamada-linkedin.md) (r05 — convite para a Newsletter) · [prompts-imagens.md](prompts-imagens.md)  
 **Acompanhamento SDD:** [Tasks da Iniciativa 03](../../../spec%20editorial/concluida/03-piloto-editorial/03-tasks-piloto-editorial.md) e [Índice de Publicações](../../PUBLICACOES.md)  
-**Estado:** Artigo e chamada prontos; chamada atualizada para lançamento oficial da Newsletter "Reencarnei no Reino dos Agentes"; aguardando envio/URL pública.
+**Estado:** Artigo e chamada publicados há ~1 mês (conferido em 2026-12-17). Artigo como Edição #01 da newsletter “Reencarnei no Reino dos Agents”, título “Renasci em outro mundo. Meu inventário ainda tinha anos de TI”: https://pt.linkedin.com/pulse/renasci-em-outro-mundo-meu-invent%C3%A1rio-ainda-tinha-anos-brussolo-tz7se — Chamada no feed (194 impressões): https://www.linkedin.com/feed/update/urn:li:activity:7524863133178327040/
 
 ---
 

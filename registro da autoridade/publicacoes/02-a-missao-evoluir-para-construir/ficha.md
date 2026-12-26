@@ -4,7 +4,7 @@
 **Origem:** [Jornada, etapa 02](<../../Template jornada do heroi/02-a-missao-evoluir-para-construir.md>) · [Anexo 02 com levantamento investigativo](<../../Template jornada do heroi/02-texto-anexo.md#levantamento-investigativo>)  
 **Peças entregues:** [artigo.md](artigo.md) (r04 - clímax da quebra de layout, harness e campo de força) · [chamada-linkedin.md](chamada-linkedin.md) (r04 - ajustada para Edição #02 da Newsletter) · [prompts-imagens.md](prompts-imagens.md) · [capa-edicao-02.jpg](capa-edicao-02.jpg) (Capa 3D canônica 16:9)  
 **Acompanhamento:** [Índice de Publicações](../../PUBLICACOES.md) · Governança AIOX via [AGENTS.md](../../../AGENTS.md)  
-**Estado:** Artigo, chamada e capa 3D canônica prontos; configurada como Edição #02 da Newsletter oficial "Reencarnei no Reino dos Agentes"; aguardando envio/URL pública.
+**Estado:** Artigo, chamada e capa publicados há ~1 mês (conferido em 2026-12-17). Artigo como Edição #02 da newsletter “Reencarnei no Reino dos Agents”: https://www.linkedin.com/pulse/miss%C3%A3o-evoluir-para-construir-rahman-brussolo-pzbre/ — Chamada no feed (~185 impressões): https://www.linkedin.com/feed/update/urn:li:ugcPost:7524866728980299778/
 
 ---
 
