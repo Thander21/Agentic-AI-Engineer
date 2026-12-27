@@ -1,6 +1,6 @@
 # Índice de posts e artigos
 
-**Versão:** 0.17 — 26/12/2026. [Registro](README.md) · [Modelo](modelos/texto-publico.md) · [Governança AIOX](<../AGENTS.md>)
+**Versão:** 0.18 — 27/12/2026. [Registro](README.md) · [Modelo](modelos/texto-publico.md) · [Governança AIOX](<../AGENTS.md>)
 
 Este índice reúne todas as peças identificadas no acervo disponível: rascunhos e textos anteriores usados como fontes de voz. Não comprova que toda a produção externa do autor foi importada. A origem pode ser jornada, estudo ou ambas; peças anteriores ao projeto são identificadas como referências, sem associá-las artificialmente aos novos capítulos.
 
@@ -21,6 +21,8 @@ Novas versões editoriais ficam em `publicacoes/`. As quatro amostras permanecem
 | PUB-008 | Chamada — CAP-00 (“Por que a IA parece genial num projeto e perdida em outro?”) | Jornada/estudo, convite para PUB-007. | Publicada no feed. | 205 impressões (melhor do trilho), 1 reação, 2 comentários. URL: https://www.linkedin.com/feed/update/urn:li:activity:7521551451857534976/ |
 | PUB-009 | [Por que você NÃO deveria usar o Remote Control do Claude Code](<extras/01 - ClaudeCode Remote/01 - controleremoto.md>) | Extra/ferramentas; artigo avulso. | Publicado. | Há ~1 mês (conferido em 2026-12-17). URL: https://www.linkedin.com/pulse/por-que-voc%C3%AA-n%C3%A3o-deveria-usar-o-remote-control-do-claude-brussolo-2h7oe |
 | PUB-010 | Chamada — Remote Control do Claude Code | Convite para PUB-009. | Publicada no feed. | 94 impressões. URL: https://www.linkedin.com/feed/update/urn:li:activity:7519337059120058368/ |
+| PUB-011 | [Escolhi minha classe. Ela não era uma ferramenta.](publicacoes/03-a-classe-engenheiro-agentico/artigo.md) | Jornada, etapa 03; [Ficha](publicacoes/03-a-classe-engenheiro-agentico/ficha.md), entrevista de 2026-12-27. | r01, rascunho e capa aprovados pelo autor em 2026-12-27; prova final feita. | Pronta para a Edição #03 da newsletter; não publicada. |
+| PUB-012 | [Chamada — Escolhi minha classe. Ela não era uma ferramenta.](publicacoes/03-a-classe-engenheiro-agentico/chamada-linkedin.md) | Jornada, convite para PUB-011 e Edição #03; [Ficha](publicacoes/03-a-classe-engenheiro-agentico/ficha.md). | r01, aprovada com o artigo. | Pronta para o feed; não publicada. |
 | AMO-01 | [Amostras de voz autoral](<Template jornada do heroi/AMOSTRAS_DE_VOZ.md>), texto “Aprenda a aprender: Uma Jornada de auto aperfeiçoamento com OutSystems”. | Referência anterior: aprendizagem; sem CAP associado. | Cópia de fonte, sem revisão editorial nesta iniciativa; data exibida 29/03/2024. | Autoria declarada pelo autor; URL e versão publicada não conferidas. |
 | AMO-02 | [Mesma fonte](<Template jornada do heroi/AMOSTRAS_DE_VOZ.md>), “Entrega imediata e melhoria constante com Low-Code”. | Referência anterior: experiência e desenvolvimento; sem CAP associado. | Cópia de fonte; data exibida 26/07/2022. | Autoria declarada pelo autor; URL e versão publicada não conferidas. |
 | AMO-03 | [Mesma fonte](<Template jornada do heroi/AMOSTRAS_DE_VOZ.md>), “O verdadeiro significado de ‘sextou’”. | Referência anterior de humor narrativo. | Cópia de fonte; data exibida 02/05/2025, editada. | Autor relatou ajuda de IA no contexto e palavras para Portugal; URL e versão publicada não conferidas. |
